@@ -125,7 +125,7 @@ func encode(results map[string]entry) []byte {
 func render(results map[string]entry) []byte {
 	var b bytes.Buffer
 	b.WriteString("# Google Chrome Offline Installers (extract with 7-Zip)\n")
-	b.WriteString("Stable release archive: https://github.com/Bush2021/chrome_installer/releases\n\n")
+	b.WriteString("Stable release archive: https://github.com/rnus699/chrome_installer/releases\n\n")
 	b.WriteString("## Contents\n\n")
 	var channels []omaha.Channel
 	for _, ch := range omaha.Channels {
